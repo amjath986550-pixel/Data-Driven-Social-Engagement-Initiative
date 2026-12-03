@@ -1,0 +1,77 @@
+{
+  "records": 1000,
+  "unique_posts": 1000,
+  "collection_snapshots": 41,
+  "collected_at_min": "2026-12-03T05:42:16.851931+00:00",
+  "collected_at_max": "2026-12-03T05:42:58.499834+00:00",
+  "engagement_mean": 0.036,
+  "engagement_median": 0.0,
+  "engagement_p75": 0.0,
+  "positive_sentiment_share": 0.373,
+  "neutral_sentiment_share": 0.461,
+  "negative_sentiment_share": 0.166,
+  "platforms": {
+    "Bluesky": 1000
+  },
+  "topics": {
+    "Other": 789,
+    "Technology": 150,
+    "News and Society": 18,
+    "Entertainment": 18,
+    "Relationships": 15,
+    "Education": 8,
+    "Climate": 1,
+    "Wellbeing": 1
+  },
+  "post_types": {
+    "text": 663,
+    "link": 132,
+    "image": 126,
+    "quote/repost": 69,
+    "video": 10
+  },
+  "ab_comparison": [
+    {
+      "group_a": "text",
+      "group_b": "image",
+      "welch_t": 0.895699340594809,
+      "p_value": 0.37145791525022054,
+      "interpretation": "observational difference; not causal A/B testing"
+    }
+  ],
+  "post_type_summary": {
+    "image": {
+      "count": 126,
+      "mean": 0.024,
+      "median": 0.0
+    },
+    "link": {
+      "count": 132,
+      "mean": 0.023,
+      "median": 0.0
+    },
+    "quote/repost": {
+      "count": 69,
+      "mean": 0.058,
+      "median": 0.0
+    },
+    "text": {
+      "count": 663,
+      "mean": 0.038,
+      "median": 0.0
+    },
+    "video": {
+      "count": 10,
+      "mean": 0.1,
+      "median": 0.0
+    }
+  },
+  "model_metrics": {},
+  "best_model": "Not trained: the collected data contains only one high-engagement class.",
+  "trend_forecast": {},
+  "recommendations": [
+    "Explore Climate content first: it had the highest observed median interactions in this collection (median 0).",
+    "Test image formats in future randomized experiments; it had the highest observed median interactions (median 0).",
+    "Consider testing posts around 00:00 UTC; this is an observational peak, not a guaranteed best time."
+  ]
+}
